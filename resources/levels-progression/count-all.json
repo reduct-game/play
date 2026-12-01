@@ -334,17 +334,21 @@
             "board": [
                 "concat"
             ],
-            "globals": {},
+            "globals": {
+                "first": "function first(a) {return get(a,0);}",
+                "remove_first": "function remove_first(a) {return length(a) < 2 ? [] : slice(a, 1, length(a))}"
+            },
             "goal": [
                 "[A, B, A]"
             ],
             "input": [],
             "output": [],
             "syntax": [],
-            "textgoal": "Just as a reminder, concat glues two lists together. ",
+            "textgoal": "Remember concat, which glues two lists together? Use it with remove_first to make this list.",
             "toolbox": [
                 "[A]",
-                "[B, A]"
+                "[B, B, A]",
+                "remove_first"
             ]
         },
         {
