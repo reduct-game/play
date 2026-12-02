@@ -12,7 +12,7 @@
                 "__autograder(0)",
                 "__autograder(1)",
                 "__autograder(2)",
-                "function myRepeat(num,func,value) { return  ((num) == (0)) ? (_) : ((func)(myRepeat(_, func, _))); }",
+                "function myRepeat(num,func,value) { return  ((num) == (0)) ? (_) : ((func)(myRepeat(_, _, _))); }",
                 "func",
                 "_ - 1"
             ],

@@ -6,7 +6,7 @@
         {
             "animationScales": {},
             "board": [
-                "get(a, _)",
+                "get(_, _)",
                 "[A, B, B]"
             ],
             "globals": {},

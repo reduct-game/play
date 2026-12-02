@@ -47,11 +47,14 @@
         {
             "animationScales": {},
             "board": [
-                "function countUpTo(x, n) { return x == _ ? x : countUpTo(x + 1, n); }"
+                "function countUpTo(x, n) { return x == _ ? x : countUpTo(x + 1, n); }",
+                "__tests(testMe(1, 5), testMe(5, 10), testMe(7, 7))"
             ],
             "globals": {},
             "goal": [
-                "5"
+                "5",
+                "10",
+                "7"
             ],
             "input": [],
             "output": [],

@@ -174,6 +174,8 @@
             "animationScales": {},
             "board": [
                 "function multiplyTogether(a, b) { return _; }",
+                "x => _",
+                "x",
                 "a",
                 "b",
                 "__tests(testMe(9, 7), testMe(12, 3))"
@@ -187,7 +189,7 @@
                 "36"
             ],
             "syntax": [],
-            "textgoal": "Define a function that computes the multiplication of a and b",
+            "textgoal": "Now build multiplyTogether yourself using repeat and add.",
             "toolbox": [
                 "__unlimited; _(_)",
                 "add",
