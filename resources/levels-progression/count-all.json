@@ -1,6 +1,6 @@
 {
     "chapterName": "Count",
-    "description": "Harder levels using define",
+    "description": "Practice recursive functions on lists.",
     "language": "JavaScript",
     "levels": [
         {

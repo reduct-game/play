@@ -1,6 +1,6 @@
 {
-    "chapterName": "Replication",
-    "description": "Functions that make many things.",
+    "chapterName": "Let Expressions",
+    "description": "Using local bindings with let expressions.",
     "language": "JavaScript",
     "levels": [
         {

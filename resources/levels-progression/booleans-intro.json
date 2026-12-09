@@ -1,6 +1,6 @@
 {
     "chapterName": "Booleans",
-    "description": "Tests of equality and typing operators",
+    "description": "Equality, conditionals, and Boolean operators.",
     "language": "JavaScript",
     "levels": [
         {
@@ -226,7 +226,7 @@
             "animationScales": {},
             "board": [
                 "!_",
-                "_ == 'true'"
+                "_ == true"
             ],
             "globals": {},
             "goal": [

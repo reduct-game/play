@@ -117,7 +117,7 @@
                 "add"
             ],
             "defines": [
-                "function multiplyBySix(a) { return repeat(a, add(2), 0); }"
+                "function multiplyBySix(a) { return repeat(6, (x => add(a, x)))(0); }"
             ],
             "fade": {},
             "globals": {

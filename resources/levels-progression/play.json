@@ -1,23 +1,28 @@
 {
-    "chapterName": "Booleans and Lists",
-    "description": "Booleans and Lists",
+    "chapterName": "Free Play",
+    "description": "Experiment with functions and lists from the course.",
     "language": "JavaScript",
     "levels": [
         {
             "animationScales": {},
             "board": [],
-            "defines": [
-                "function fold(f, a, i) { return 0;}"
-            ],
             "globals": {},
             "goal": [],
             "hideGlobals": [
                 "addOne"
             ],
             "syntax": [],
-            "textgoal": "play",
+            "textgoal": "Free play: experiment with functions and lists. There is no set goal.",
             "toolbox": [
-                "addOne"
+                "addOne",
+                "1",
+                "2",
+                "3",
+                "[1,2,3]",
+                "head",
+                "tail",
+                "count",
+                "reverse"
             ]
         }
     ],

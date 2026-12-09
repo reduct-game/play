@@ -208,7 +208,7 @@
                 "__tests(testMe(1, 2), testMe(0, 1), testMe(2, 0), testMe(3, 2))"
             ],
             "defines": [
-                "function firstNonZero(x, y) { return x == 0 ? x : y; }"
+                "function firstNonZero(x, y) { return x == 0 ? y : x; }"
             ],
             "globals": {},
             "goal": [

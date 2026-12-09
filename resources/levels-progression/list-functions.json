@@ -1,17 +1,17 @@
 {
-    "chapterName": "Multi-Argument Functions",
-    "description": "Functions that take many things!",
+    "chapterName": "List Functions",
+    "description": "Functions that operate on lists.",
     "language": "JavaScript",
     "levels": [
         {
             "animationScales": {},
             "board": [
                 "function head(list) {return get(list, 0);}",
-                "function tail(list) {length(list) == 1 ? [] : slice(list, 1, length(list)); }"
+                "function tail(list) { return length(list) == 1 ? [] : slice(list, 1, length(list)); }"
             ],
             "defines": [
                 "function head(list) { return get(list, 0); }",
-                "function tail(list) {length(list) == 1 ? [] : slice(list, 1, length(list)); }"
+                "function tail(list) { return length(list) == 1 ? [] : slice(list, 1, length(list)); }"
             ],
             "globals": {},
             "goal": [
@@ -93,10 +93,10 @@
         {
             "animationScales": {},
             "board": [
-                "function reverse(list) { (length(list) < 2) ? list : concat(reverse(tail(list)), [head(list)]) }"
+                "function reverse(list) { return (length(list) < 2) ? list : concat(reverse(tail(list)), [head(list)]); }"
             ],
             "defines": [
-                "function reverse(list) { (length(list) < 2) ? list : concat(reverse(tail(list)), [head(list)]) }"
+                "function reverse(list) { return (length(list) < 2) ? list : concat(reverse(tail(list)), [head(list)]); }"
             ],
             "globals": {},
             "goal": [
@@ -113,10 +113,10 @@
         {
             "animationScales": {},
             "board": [
-                "function count(list) {list == [] ? 0 : 1 + count(tail(list))}"
+                "function count(list) { return list == [] ? 0 : 1 + count(tail(list)); }"
             ],
             "defines": [
-                "function count(list) {list == [] ? 0 : 1 + count(tail(list))}"
+                "function count(list) { return list == [] ? 0 : 1 + count(tail(list)); }"
             ],
             "globals": {},
             "goal": [
@@ -202,7 +202,7 @@
                 "[]",
                 "list",
                 "[1,2,4,3]",
-                "__unlimited; tooSmall"
+                "__unlimited; smallList"
             ],
             "tutorialUrl": "None"
         },
@@ -382,21 +382,6 @@
                 "__unlimited; head",
                 "__unlimited; tail",
                 "__unlimited; [1,2,3]"
-            ],
-            "tutorialUrl": "None"
-        },
-        {
-            "animationScales": {},
-            "board": [],
-            "defines": [
-                "function fold(f, a, i) { return 0;}"
-            ],
-            "globals": {},
-            "goal": [],
-            "syntax": [],
-            "textgoal": "play",
-            "toolbox": [
-                "addOne"
             ],
             "tutorialUrl": "None"
         }

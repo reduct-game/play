@@ -16,7 +16,7 @@
             "input": [],
             "output": [],
             "syntax": [],
-            "textgoal": "This function uses recursion to count down to 0",
+            "textgoal": "This function uses recursion to count down to 10",
             "toolbox": [
                 "countDown"
             ],
@@ -165,7 +165,6 @@
             "syntax": [],
             "textgoal": "Define a function that outputs the difference between x and 10",
             "toolbox": [
-                "maybe",
                 "__unlimited;countAboveTen",
                 "_ + 1",
                 "_ - 1",

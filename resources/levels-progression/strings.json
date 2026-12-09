@@ -1,6 +1,6 @@
 {
-    "chapterName": "Replication",
-    "description": "Functions that make many things.",
+    "chapterName": "Strings",
+    "description": "Functions that operate on strings.",
     "language": "JavaScript",
     "levels": [
         {
